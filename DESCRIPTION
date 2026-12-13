@@ -1,0 +1,26 @@
+Package: sncRNAActivity
+Title: Flexible Target Scanning and Activity Inference for Small Non-Coding RNAs
+Version: 0.1.1
+Authors@R: person("Anastasiia", "Zaremba", role = c("aut", "cre"),
+    email = "46593756+Norreanea@users.noreply.github.com")
+Description: Provides reproducible, organism-agnostic target scanning and
+    expression-based activity scoring for small non-coding RNAs, including
+    tRNA-derived fragments. Users supply transcript sequences, a
+    transcript-to-gene map, expression matrices, and arbitrary sample and
+    group metadata. The package separates sequence prediction from
+    cell-level or sample-level activity analysis.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Depends:
+    R (>= 4.1)
+Imports:
+    Biostrings,
+    digest,
+    Matrix,
+    stats,
+    utils
+Suggests:
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 8.0.0
